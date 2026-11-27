@@ -1,0 +1,301 @@
+id_registro,grupo_racial,faixa_etaria,tipo_ocorrencia,horas_resposta,denuncia_resolvida
+1,Mulheres Negras,30-44,Controle relacional,7.95,1
+2,Mulheres Brancas,18-29,Doxing,2.5,1
+3,Mulheres Negras,18-29,Imagem intima IA,18.8,1
+4,Mulheres Negras,30-44,Controle relacional,2.7,1
+5,Mulheres Negras,18-29,Doxing,0.41,1
+6,Mulheres Brancas,18-29,Doxing,1.64,1
+7,Outras,30-44,Perseguicao e perfis falsos,10.3,1
+8,Mulheres Negras,18-29,Doxing,8.75,1
+9,Mulheres Brancas,18-29,Imagem intima IA,1.64,0
+10,Mulheres Negras,18-29,Perseguicao e perfis falsos,5.35,0
+11,nan,18-29,Divulgacao intima sem consentimento,19.69,1
+12,Outras,45+,Doxing,8.1,0
+13,Mulheres Brancas,30-44,Doxing,4.32,1
+14,Mulheres Brancas,45+,Perseguicao e perfis falsos,8.93,0
+15,Mulheres Brancas,45+,Imagem intima IA,2.05,1
+16,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,6.8,1
+17,Mulheres Negras,18-29,Divulgacao intima sem consentimento,1.97,0
+18,Mulheres Negras,30-44,Doxing,10.74,1
+19,Mulheres Negras,18-29,Divulgacao intima sem consentimento,0.3,0
+20,Mulheres Negras,18-29,Controle relacional,1.21,0
+21,Mulheres Brancas,45+,Imagem intima IA,4.61,0
+22,Mulheres Negras,45+,Perseguicao e perfis falsos,6.94,1
+23,Mulheres Brancas,18-29,Perseguicao e perfis falsos,2.15,1
+24,Mulheres Negras,30-44,Imagem intima IA,2.67,1
+25,Mulheres Negras,30-44,Controle relacional,2.43,0
+26,Mulheres Negras,30-44,Perseguicao e perfis falsos,3.04,0
+27,Mulheres Negras,18-29,Divulgacao intima sem consentimento,6.12,1
+28,Mulheres Brancas,30-44,Controle relacional,1.28,1
+29,Mulheres Negras,45+,Perseguicao e perfis falsos,7.42,0
+30,Mulheres Negras,30-44,Perseguicao e perfis falsos,6.1,0
+31,Mulheres Negras,18-29,Doxing,1.28,1
+32,Mulheres Indígenas,45+,Controle relacional,2.67,1
+33,Mulheres Brancas,18-29,Imagem intima IA,16.45,1
+34,Mulheres Brancas,30-44,Doxing,7.75,1
+35,Mulheres Negras,30-44,Controle relacional,2.52,0
+36,nan,18-29,Controle relacional,19.59,0
+37,Mulheres Brancas,45+,Divulgacao intima sem consentimento,6.29,1
+38,Mulheres Negras,30-44,Divulgacao intima sem consentimento,5.7,1
+39,Outras,nan,Controle relacional,0.15,0
+40,Mulheres Negras,45+,Imagem intima IA,1.8,1
+41,Mulheres Brancas,45+,Divulgacao intima sem consentimento,0.21,0
+42,Mulheres Negras,45+,Controle relacional,2.73,1
+43,Mulheres Negras,18-29,Controle relacional,2.57,1
+44,Mulheres Brancas,30-44,Perseguicao e perfis falsos,4.62,1
+45,Mulheres Negras,30-44,Controle relacional,4.2,1
+46,Mulheres Negras,30-44,Perseguicao e perfis falsos,25.75,1
+47,Mulheres Brancas,30-44,Divulgacao intima sem consentimento,0.58,1
+48,Mulheres Negras,18-29,Doxing,0.57,1
+49,Mulheres Brancas,18-29,Controle relacional,8.95,0
+50,Mulheres Brancas,30-44,Controle relacional,12.68,1
+51,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,4.7,0
+52,Mulheres Negras,30-44,Controle relacional,3.08,1
+53,Mulheres Negras,18-29,Imagem intima IA,1.94,1
+54,Mulheres Negras,18-29,Divulgacao intima sem consentimento,10.98,1
+55,Mulheres Negras,18-29,Controle relacional,15.57,1
+56,Mulheres Brancas,30-44,Controle relacional,4.97,1
+57,Mulheres Brancas,18-29,Imagem intima IA,11.3,1
+58,Mulheres Negras,30-44,Perseguicao e perfis falsos,9.26,0
+59,Mulheres Negras,18-29,Controle relacional,4.96,1
+60,Mulheres Brancas,30-44,Divulgacao intima sem consentimento,10.42,1
+61,Mulheres Brancas,30-44,Controle relacional,0.01,1
+62,Mulheres Negras,18-29,Divulgacao intima sem consentimento,3.19,1
+63,Mulheres Negras,30-44,Imagem intima IA,7.1,0
+64,Mulheres Negras,30-44,Doxing,2.99,1
+65,Outras,45+,Perseguicao e perfis falsos,2.89,0
+66,nan,18-29,Perseguicao e perfis falsos,15.3,0
+67,Mulheres Negras,45+,Imagem intima IA,3.61,0
+68,Mulheres Negras,18-29,Controle relacional,2.38,1
+69,Mulheres Brancas,nan,Imagem intima IA,0.56,1
+70,Mulheres Negras,18-29,Perseguicao e perfis falsos,6.04,1
+71,Mulheres Brancas,18-29,Doxing,0.24,1
+72,Mulheres Negras,18-29,Perseguicao e perfis falsos,3.15,1
+73,Mulheres Brancas,45+,Doxing,2.96,1
+74,nan,30-44,Controle relacional,1.55,1
+75,Mulheres Indígenas,nan,Imagem intima IA,17.86,1
+76,Mulheres Brancas,18-29,Controle relacional,3.01,1
+77,Mulheres Negras,45+,Doxing,8.94,0
+78,nan,18-29,Imagem intima IA,4.44,1
+79,Mulheres Negras,18-29,Doxing,4.35,1
+80,Mulheres Negras,30-44,Divulgacao intima sem consentimento,0.98,1
+81,Mulheres Negras,18-29,Imagem intima IA,1.05,1
+82,Mulheres Brancas,30-44,Perseguicao e perfis falsos,0.65,0
+83,Mulheres Negras,30-44,Controle relacional,12.41,1
+84,Mulheres Negras,18-29,Doxing,0.01,1
+85,Mulheres Negras,18-29,Divulgacao intima sem consentimento,7.05,0
+86,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,0.32,1
+87,Mulheres Negras,18-29,Controle relacional,9.14,1
+88,Mulheres Brancas,45+,Imagem intima IA,1.32,1
+89,Mulheres Brancas,30-44,Doxing,2.86,1
+90,Outras,18-29,Divulgacao intima sem consentimento,3.48,1
+91,Outras,30-44,Imagem intima IA,6.63,1
+92,Mulheres Negras,18-29,Doxing,4.43,1
+93,nan,30-44,Divulgacao intima sem consentimento,7.29,1
+94,Mulheres Brancas,18-29,Perseguicao e perfis falsos,11.03,1
+95,Mulheres Brancas,30-44,Controle relacional,1.23,1
+96,Mulheres Brancas,30-44,Divulgacao intima sem consentimento,7.39,1
+97,Mulheres Brancas,18-29,Perseguicao e perfis falsos,14.82,0
+98,Outras,45+,Controle relacional,3.81,0
+99,Mulheres Negras,30-44,Doxing,13.13,1
+100,Mulheres Brancas,30-44,Imagem intima IA,1.67,0
+101,Mulheres Brancas,18-29,Imagem intima IA,17.65,1
+102,Mulheres Negras,18-29,Perseguicao e perfis falsos,7.25,1
+103,Mulheres Brancas,18-29,Doxing,19.99,0
+104,Mulheres Negras,18-29,Perseguicao e perfis falsos,0.53,0
+105,Mulheres Brancas,18-29,Doxing,2.87,0
+106,Mulheres Negras,30-44,Doxing,15.35,0
+107,Mulheres Brancas,18-29,Perseguicao e perfis falsos,8.25,1
+108,Mulheres Indígenas,30-44,Doxing,0.39,1
+109,Mulheres Brancas,18-29,Doxing,13.4,1
+110,Mulheres Negras,30-44,Perseguicao e perfis falsos,3.15,0
+111,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,1.89,1
+112,Mulheres Negras,45+,Divulgacao intima sem consentimento,4.64,1
+113,Mulheres Brancas,45+,Perseguicao e perfis falsos,3.03,1
+114,Mulheres Negras,30-44,Perseguicao e perfis falsos,1.56,1
+115,Mulheres Negras,18-29,Perseguicao e perfis falsos,7.04,1
+116,Mulheres Negras,18-29,Perseguicao e perfis falsos,11.03,1
+117,Mulheres Negras,30-44,Imagem intima IA,5.03,0
+118,Mulheres Brancas,30-44,Perseguicao e perfis falsos,4.31,1
+119,Mulheres Negras,18-29,Imagem intima IA,1.74,1
+120,Mulheres Brancas,30-44,Perseguicao e perfis falsos,6.25,0
+121,Mulheres Brancas,18-29,Controle relacional,1.18,0
+122,Mulheres Indígenas,18-29,Doxing,0.11,0
+123,Mulheres Negras,30-44,Doxing,11.18,1
+124,Mulheres Negras,30-44,Controle relacional,2.09,1
+125,Mulheres Negras,18-29,Controle relacional,7.54,1
+126,Mulheres Negras,18-29,Doxing,6.45,1
+127,Mulheres Brancas,18-29,Imagem intima IA,7.08,1
+128,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,2.03,1
+129,Mulheres Negras,45+,Imagem intima IA,7.33,1
+130,Mulheres Brancas,45+,Perseguicao e perfis falsos,5.49,1
+131,nan,30-44,Perseguicao e perfis falsos,3.34,0
+132,Mulheres Brancas,18-29,Imagem intima IA,1.92,1
+133,Mulheres Brancas,18-29,Controle relacional,0.88,1
+134,Mulheres Indígenas,45+,Divulgacao intima sem consentimento,4.46,1
+135,Mulheres Negras,18-29,Doxing,3.92,0
+136,Mulheres Brancas,18-29,Perseguicao e perfis falsos,5.56,0
+137,Mulheres Brancas,30-44,Doxing,6.57,1
+138,Mulheres Indígenas,18-29,Perseguicao e perfis falsos,1.4,1
+139,Mulheres Negras,18-29,Divulgacao intima sem consentimento,4.76,0
+140,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,8.49,0
+141,Mulheres Brancas,30-44,Perseguicao e perfis falsos,13.76,0
+142,Mulheres Negras,30-44,Perseguicao e perfis falsos,12.71,1
+143,Mulheres Negras,30-44,Controle relacional,11.87,1
+144,Mulheres Negras,30-44,Perseguicao e perfis falsos,4.22,1
+145,nan,18-29,Doxing,4.3,1
+146,Mulheres Negras,18-29,Controle relacional,7.69,0
+147,Mulheres Negras,30-44,Imagem intima IA,5.25,1
+148,Mulheres Negras,18-29,Doxing,0.72,0
+149,Mulheres Negras,30-44,Controle relacional,2.15,1
+150,Mulheres Negras,30-44,Divulgacao intima sem consentimento,2.78,1
+151,Outras,nan,Divulgacao intima sem consentimento,3.77,1
+152,Mulheres Negras,18-29,Imagem intima IA,0.64,1
+153,Mulheres Brancas,18-29,Doxing,5.75,1
+154,Mulheres Negras,30-44,Divulgacao intima sem consentimento,1.51,1
+155,Mulheres Brancas,18-29,Controle relacional,2.77,0
+156,Mulheres Negras,18-29,Divulgacao intima sem consentimento,0.37,0
+157,Mulheres Brancas,45+,Controle relacional,3.71,0
+158,Mulheres Negras,30-44,Imagem intima IA,6.16,0
+159,Mulheres Negras,18-29,Perseguicao e perfis falsos,3.94,0
+160,Mulheres Brancas,18-29,Imagem intima IA,1.4,1
+161,Mulheres Brancas,45+,Divulgacao intima sem consentimento,0.51,1
+162,Mulheres Negras,30-44,Divulgacao intima sem consentimento,1.9,1
+163,Mulheres Negras,45+,Controle relacional,5.68,1
+164,Mulheres Brancas,30-44,Doxing,1.9,1
+165,Mulheres Negras,18-29,Controle relacional,6.14,1
+166,Mulheres Negras,18-29,Controle relacional,13.34,1
+167,nan,18-29,Controle relacional,4.55,1
+168,Mulheres Negras,30-44,Doxing,6.69,1
+169,Mulheres Negras,18-29,Doxing,3.5,0
+170,Mulheres Negras,18-29,Doxing,4.26,1
+171,Mulheres Negras,18-29,Controle relacional,0.45,0
+172,Mulheres Negras,30-44,Controle relacional,1.08,1
+173,Mulheres Brancas,18-29,Doxing,2.91,1
+174,nan,45+,Perseguicao e perfis falsos,4.37,0
+175,Outras,18-29,Imagem intima IA,1.96,1
+176,Mulheres Negras,45+,Doxing,8.29,1
+177,Mulheres Indígenas,45+,Controle relacional,2.54,0
+178,Mulheres Negras,45+,Controle relacional,4.52,1
+179,Mulheres Brancas,18-29,Doxing,0.53,0
+180,Mulheres Negras,45+,Perseguicao e perfis falsos,9.97,1
+181,Mulheres Brancas,18-29,Imagem intima IA,7.47,1
+182,Mulheres Brancas,18-29,Imagem intima IA,9.4,1
+183,Mulheres Indígenas,18-29,Doxing,8.06,1
+184,nan,30-44,Controle relacional,4.79,1
+185,Mulheres Negras,18-29,Doxing,3.72,1
+186,Mulheres Brancas,45+,Controle relacional,4.42,1
+187,Mulheres Brancas,18-29,Controle relacional,11.54,1
+188,Mulheres Negras,30-44,Doxing,0.05,1
+189,Mulheres Brancas,45+,Divulgacao intima sem consentimento,0.78,0
+190,Mulheres Negras,18-29,Controle relacional,1.22,1
+191,Mulheres Negras,30-44,Doxing,4.46,1
+192,Mulheres Brancas,30-44,Perseguicao e perfis falsos,1.22,1
+193,Mulheres Negras,30-44,Divulgacao intima sem consentimento,14.29,0
+194,Mulheres Brancas,30-44,Controle relacional,1.71,1
+195,Mulheres Brancas,45+,Controle relacional,4.84,1
+196,Mulheres Negras,30-44,Doxing,0.99,0
+197,Outras,30-44,Perseguicao e perfis falsos,1.99,1
+198,Mulheres Negras,18-29,Controle relacional,5.56,1
+199,Mulheres Negras,18-29,Perseguicao e perfis falsos,2.8,1
+200,Mulheres Negras,18-29,Controle relacional,0.08,1
+201,Mulheres Brancas,45+,Divulgacao intima sem consentimento,20.5,1
+202,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,9.18,1
+203,Mulheres Negras,45+,Perseguicao e perfis falsos,2.45,1
+204,Mulheres Brancas,18-29,Imagem intima IA,3.03,0
+205,Mulheres Brancas,18-29,Perseguicao e perfis falsos,20.1,1
+206,Mulheres Brancas,18-29,Perseguicao e perfis falsos,3.04,0
+207,Mulheres Negras,18-29,Perseguicao e perfis falsos,0.25,1
+208,Mulheres Negras,18-29,Doxing,0.36,1
+209,Outras,18-29,Controle relacional,18.77,1
+210,Mulheres Indígenas,30-44,Divulgacao intima sem consentimento,9.57,1
+211,Mulheres Negras,18-29,Imagem intima IA,5.1,1
+212,Mulheres Brancas,30-44,Divulgacao intima sem consentimento,3.14,1
+213,Mulheres Negras,nan,Perseguicao e perfis falsos,6.1,0
+214,Mulheres Negras,18-29,Divulgacao intima sem consentimento,8.71,0
+215,Mulheres Negras,30-44,Controle relacional,2.27,1
+216,Mulheres Negras,nan,Doxing,6.65,1
+217,Mulheres Negras,30-44,Perseguicao e perfis falsos,3.49,1
+218,Outras,30-44,Doxing,0.06,0
+219,Mulheres Brancas,30-44,Doxing,5.9,0
+220,Mulheres Negras,18-29,Divulgacao intima sem consentimento,9.62,0
+221,Mulheres Negras,30-44,Controle relacional,11.62,1
+222,Mulheres Negras,45+,Imagem intima IA,1.08,1
+223,Mulheres Brancas,45+,Perseguicao e perfis falsos,6.41,1
+224,Mulheres Brancas,30-44,Perseguicao e perfis falsos,3.34,1
+225,Mulheres Negras,18-29,Imagem intima IA,3.71,1
+226,Mulheres Negras,30-44,Imagem intima IA,4.16,1
+227,Mulheres Brancas,45+,Perseguicao e perfis falsos,6.09,1
+228,nan,nan,Perseguicao e perfis falsos,3.91,1
+229,Mulheres Brancas,18-29,Doxing,3.27,0
+230,Mulheres Indígenas,45+,Imagem intima IA,6.33,1
+231,Mulheres Negras,30-44,Imagem intima IA,1.67,0
+232,Mulheres Negras,45+,Doxing,3.55,1
+233,Mulheres Indígenas,18-29,Perseguicao e perfis falsos,8.4,0
+234,Mulheres Brancas,nan,Controle relacional,1.9,1
+235,Mulheres Negras,30-44,Imagem intima IA,0.63,0
+236,Mulheres Negras,18-29,Controle relacional,15.19,1
+237,Mulheres Negras,30-44,Perseguicao e perfis falsos,9.41,1
+238,Mulheres Brancas,18-29,Controle relacional,6.39,0
+239,Mulheres Negras,30-44,Doxing,2.24,1
+240,Mulheres Negras,30-44,Imagem intima IA,12.3,1
+241,Mulheres Brancas,30-44,Controle relacional,8.63,1
+242,nan,45+,Perseguicao e perfis falsos,2.36,1
+243,nan,30-44,Doxing,0.44,1
+244,Mulheres Negras,18-29,Controle relacional,4.52,1
+245,Mulheres Negras,30-44,Imagem intima IA,2.53,1
+246,Mulheres Negras,30-44,Perseguicao e perfis falsos,0.24,1
+247,Mulheres Negras,18-29,Divulgacao intima sem consentimento,1.02,1
+248,Mulheres Negras,18-29,Perseguicao e perfis falsos,2.71,1
+249,Mulheres Negras,30-44,Imagem intima IA,5.24,0
+250,Mulheres Negras,45+,Controle relacional,0.42,1
+251,nan,45+,Controle relacional,4.12,1
+252,Mulheres Negras,18-29,Perseguicao e perfis falsos,0.93,1
+253,Mulheres Negras,18-29,Divulgacao intima sem consentimento,8.39,1
+254,Outras,45+,Perseguicao e perfis falsos,0.35,1
+255,Mulheres Brancas,30-44,Doxing,11.6,0
+256,Mulheres Brancas,45+,Controle relacional,3.19,1
+257,Mulheres Negras,30-44,Imagem intima IA,2.97,1
+258,Outras,18-29,Controle relacional,2.82,0
+259,nan,30-44,Divulgacao intima sem consentimento,0.57,1
+260,Mulheres Brancas,30-44,Doxing,1.07,1
+261,nan,45+,Controle relacional,2.46,1
+262,Mulheres Brancas,18-29,Doxing,0.05,1
+263,Mulheres Negras,18-29,Imagem intima IA,26.61,1
+264,Mulheres Brancas,30-44,Controle relacional,6.2,0
+265,Mulheres Brancas,18-29,Divulgacao intima sem consentimento,7.78,1
+266,Mulheres Negras,30-44,Controle relacional,10.97,1
+267,Mulheres Brancas,nan,Controle relacional,5.05,1
+268,Mulheres Negras,30-44,Imagem intima IA,1.85,0
+269,Mulheres Indígenas,30-44,Divulgacao intima sem consentimento,1.51,1
+270,Mulheres Brancas,45+,Imagem intima IA,0.9,1
+271,Mulheres Negras,30-44,Controle relacional,5.81,0
+272,Outras,45+,Doxing,0.09,1
+273,nan,30-44,Imagem intima IA,17.86,1
+274,Mulheres Brancas,30-44,Divulgacao intima sem consentimento,1.62,1
+275,Mulheres Negras,18-29,Perseguicao e perfis falsos,5.09,1
+276,Mulheres Brancas,18-29,Controle relacional,0.79,0
+277,Mulheres Negras,30-44,Divulgacao intima sem consentimento,1.47,1
+278,Mulheres Negras,18-29,Perseguicao e perfis falsos,29.27,1
+279,Mulheres Negras,18-29,Controle relacional,6.95,1
+280,Mulheres Negras,30-44,Divulgacao intima sem consentimento,1.69,0
+281,Mulheres Brancas,30-44,Imagem intima IA,2.48,0
+282,Mulheres Negras,18-29,Perseguicao e perfis falsos,6.9,0
+283,Mulheres Negras,18-29,Divulgacao intima sem consentimento,0.53,0
+284,Mulheres Brancas,30-44,Divulgacao intima sem consentimento,14.31,1
+285,Mulheres Indígenas,18-29,Divulgacao intima sem consentimento,7.21,1
+286,Mulheres Indígenas,30-44,Controle relacional,2.8,1
+287,Mulheres Brancas,18-29,Imagem intima IA,8.89,1
+288,nan,45+,Imagem intima IA,6.37,1
+289,Mulheres Brancas,18-29,Doxing,4.5,0
+290,Mulheres Brancas,18-29,Controle relacional,1.87,0
+291,Mulheres Negras,18-29,Controle relacional,0.26,1
+292,Mulheres Negras,30-44,Doxing,0.15,0
+293,Outras,nan,Divulgacao intima sem consentimento,1.52,0
+294,Mulheres Negras,18-29,Perseguicao e perfis falsos,14.13,1
+295,Mulheres Brancas,18-29,Perseguicao e perfis falsos,7.82,0
+296,Mulheres Negras,18-29,Imagem intima IA,3.63,0
+297,Mulheres Negras,30-44,Divulgacao intima sem consentimento,4.79,1
+298,Mulheres Negras,18-29,Doxing,8.02,1
+299,Mulheres Brancas,45+,Doxing,3.09,1
+300,Mulheres Brancas,18-29,Perseguicao e perfis falsos,3.83,1
