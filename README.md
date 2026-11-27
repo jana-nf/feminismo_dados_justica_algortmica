@@ -1,5 +1,7 @@
 # Feminismo de Dados, Justiça Algorítmica e Defesa Digital
 
+[![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_rb4B4DGnRdDatvdtXAcL33)
+
 Projeto interdisciplinar em **Python / Marimo** que aplica os **7 princípios do Data Feminism** (Catherine D'Ignazio & Lauren F. Klein), a **justiça algorítmica** (Joy Buolamwini) e práticas de **Segurança da Informação / OSINT** ao enfrentamento da violência digital contra as mulheres no Brasil.
 
 ---
